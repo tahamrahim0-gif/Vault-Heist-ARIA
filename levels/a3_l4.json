@@ -1,0 +1,12 @@
+{
+  "act": 3,
+  "level": 4,
+  "title": "Auto mode and prediction",
+  "type": "avl_predict",
+  "seed": 34,
+  "goal": "Before every insert, predict which rotation the AVL tree will perform: None, LL, RR, LR or RL.",
+  "brief": "The vault now repairs itself with animated rotations. Your job is to think ahead: before each new key is inserted, predict which rotation the tree will need, or None if it stays balanced. Six predictions in a row.",
+  "steps": "Read which key is about to be inserted (top bar).|Walk down the tree in your head to see where the new leaf will land.|Go back up from that leaf and find the lowest room whose balance would become +2 or -2. If there is none, the answer is None.|Decide the zig-zag shape: new leaf left-left, right-right, left-right or right-left of that room.|Press the matching button. The insert and rotation then animate so you can check yourself. Six rounds.",
+  "hint": "Find the lowest room whose balance factor becomes +-2, then look at where the new key went (left-left, right-right, left-right or right-left).",
+  "tip": "After an insert at most ONE rebalancing (single or double rotation) is needed in AVL. Delete may need O(log n) rotations."
+}

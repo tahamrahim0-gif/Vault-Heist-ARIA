@@ -1,0 +1,13 @@
+{
+  "act": 4,
+  "level": 4,
+  "title": "Race against the guards",
+  "type": "heap_race",
+  "seed": 44,
+  "n": 8,
+  "goal": "Heap Sort the ready heap before the alarm fills up.",
+  "brief": "The heap is already valid. Now run Heap Sort against the clock: extract the maximum, repair, extract, repair, until the active heap is empty. Every extraction and every swap fills the alarm, so be efficient and always pick the larger child.",
+  "steps": "Press Extract Max. The biggest value goes to the end of the array and joins the sorted region.|Repair the new root by sifting it down. Always swap with the larger child, never the smaller.|Check there is no red ! left, then press Extract Max again.|Repeat until the active heap size reaches 0. The array is then sorted in ascending order.|Each extraction and each swap adds to the alarm. A wasted swap can make you lose.",
+  "hint": "Every extraction costs 1 step and each repair swap costs 1. Always swap with the LARGER child.",
+  "tip": "Heap sort: build a max-heap in O(n), then n extractions of O(log n) each. Total O(n log n), in place, not stable."
+}

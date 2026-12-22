@@ -1,0 +1,12 @@
+{
+  "act": 3,
+  "level": 2,
+  "title": "Manual repair: single rotations",
+  "type": "avl_single",
+  "seed": 32,
+  "goal": "Repair four unbalanced rooms using one rotation each: pick the pivot, then rotate.",
+  "brief": "One room is out of balance (marked with a gold !). You must repair it by hand with a single rotation. First pick the right room as the pivot, then choose Rotate Left or Rotate Right. Choosing the wrong direction costs +2 alarm and -50 points.",
+  "steps": "Find the room marked with the gold ! (the lowest unbalanced room). This is your pivot.|Click it to select it (white ring).|Check which side is too tall. Left child with a left-heavy child = LL case: press Rotate Right.|Right child with a right-heavy child = RR case: press Rotate Left.|Watch the animation. Every balance badge must end between -1 and +1. Four rounds.",
+  "hint": "Left-left heavy: rotate right at the unbalanced room. Right-right heavy: rotate left.",
+  "tip": "Single rotations fix LL (rotate right) and RR (rotate left). Each rotation is O(1) and keeps the BST order."
+}

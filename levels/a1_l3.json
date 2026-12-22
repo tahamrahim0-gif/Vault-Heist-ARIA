@@ -1,0 +1,13 @@
+{
+  "act": 1,
+  "level": 3,
+  "title": "The alarm spreads upward",
+  "type": "height",
+  "seed": 13,
+  "n": 8,
+  "goal": "Type the height of every room, then type the diameter (longest path in edges).",
+  "brief": "The alarm signal spreads from the leaves up to the root, and the guards need the height of every room to know how long it will take. Click rooms one at a time and type their height. When all heights are done, report the diameter of the vault.",
+  "steps": "Click any room. A text box appears at the bottom: it is waiting for a number.|Height counts ROOMS on the longest way down: a leaf has height 1, a room with one leaf child has height 2.|Type the number with the keyboard (Backspace fixes mistakes) and press Enter. Correct heights stay visible under the room as h=...|Work from the leaves upward: each room is 1 + the larger height of its two children.|When every room is done, type the diameter: the number of EDGES on the longest path between any two rooms. It does not have to pass through the root. Press Enter.",
+  "hint": "height(node) = 1 + max(height(left), height(right)). Diameter = max over nodes of (left height + right height) in edges.",
+  "tip": "height(node) = 1 + max(height(left), height(right)).  diameter = max over all nodes of (left height + right height), counted in edges."
+}

@@ -1,0 +1,14 @@
+{
+  "act": 3,
+  "level": 5,
+  "title": "Boss: order-statistic heist",
+  "type": "avl_kth",
+  "seed": 35,
+  "n": 15,
+  "k": 3,
+  "goal": "Find the room with a given rank by using subtree sizes to choose the left door, the right door, or stop.",
+  "brief": "BOSS FIGHT. Steal the k-th most valuable treasure, where rank 1 is the smallest key. Every room shows the size of its subtree (s=...). Use those sizes to jump straight to the answer in O(log n) steps, with no need to visit every room.",
+  "steps": "Read the rank k you need (top bar). You start at the root.|Look at the size of the LEFT child (0 if there is none). Call it s.|If k <= s, the answer is on the left: click the left child.|If k = s + 1, this room is the answer: click it.|Otherwise click the right child and continue with k - s - 1. Two ranks in a row: k, then k + 2.",
+  "hint": "If rank <= size(left): go left. If rank = size(left)+1: this is it. Otherwise go right with rank - size(left) - 1.",
+  "tip": "Order statistics: store subtree sizes in every node, then select(k) is O(log n). Without sizes you would need an O(n) inorder walk."
+}

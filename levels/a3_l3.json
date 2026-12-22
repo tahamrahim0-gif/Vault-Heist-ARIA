@@ -1,0 +1,12 @@
+{
+  "act": 3,
+  "level": 3,
+  "title": "Manual repair: double rotations",
+  "type": "avl_double",
+  "seed": 33,
+  "goal": "Name the imbalance case, then repair it with the correct two rotations.",
+  "brief": "Zig-zag imbalances (the heavy side bends the other way) cannot be fixed with one rotation. Identify the case first (LL, RR, LR or RL), then perform the two rotations in the right order: the heavy child first, then the pivot.",
+  "steps": "Find the gold ! room. Click the case button first: LL, RR, LR or RL (first letter = side of the heavy child, second = side of its heavy child).|For LR: select the LEFT child and press Rotate Left. Then select the pivot and press Rotate Right.|For RL: select the RIGHT child and press Rotate Right. Then select the pivot and press Rotate Left.|LL and RR still need only one rotation.|Wrong case, wrong pivot or wrong direction costs alarm and points. Four rounds.",
+  "hint": "LR: rotate LEFT at the left child, then RIGHT at the pivot. RL: rotate RIGHT at the right child, then LEFT at the pivot.",
+  "tip": "LR = rotate left at the child, then right at the pivot. RL = rotate right at the child, then left at the pivot."
+}

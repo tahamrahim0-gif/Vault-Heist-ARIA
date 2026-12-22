@@ -1,0 +1,13 @@
+{
+  "act": 4,
+  "level": 1,
+  "title": "Activate the vault",
+  "type": "heap_build",
+  "seed": 41,
+  "n": 10,
+  "goal": "Turn the array into a valid Max Heap with parent/child swaps, working bottom-up.",
+  "brief": "Welcome to the Heap Fortress. The treasure lies in an array and must be organised into a Max Heap: every parent is larger than or equal to both of its children. Swap rooms by clicking two cells (in the array or in the tree). Only a parent and one of its children may be swapped.",
+  "steps": "Find the last room that has children: array index n/2 - 1. Everything after it is a leaf and is already fine.|Compare that room with its two children. If a child is bigger, click the parent and the LARGER child to swap them.|The swapped value may still be smaller than its new children: keep sifting it down until it fits.|Move one index to the left (toward the root) and repeat until you have processed index 0.|A red ! marks a violation. The level ends when no red ! is left. Invalid swaps cost alarm.",
+  "hint": "Start at the last non-leaf node (index n/2 - 1) and sift down, moving toward the root.",
+  "tip": "Bottom-up build heap is O(n), not O(n log n). Always swap with the LARGER child so the heap property stays true on the other side."
+}

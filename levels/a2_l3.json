@@ -1,0 +1,13 @@
+{
+  "act": 2,
+  "level": 3,
+  "title": "Steal and collapse",
+  "type": "bst_delete",
+  "seed": 23,
+  "n": 11,
+  "goal": "For each gold room, choose its delete case: leaf, one child, or two children (successor).",
+  "brief": "Steal the gold room and collapse the vault around the hole. Deleting from a BST depends on how many children the room has. First choose the right case with the buttons, then watch the animation show exactly how the tree repairs itself.",
+  "steps": "Look at the gold room and count its children: 0, 1 or 2.|Press Leaf if it has no children. The room just disappears.|Press One child if it has exactly one. That child takes its place and its whole subtree comes along.|Press Two children (successor) if it has both. The smallest key of the right subtree is copied into the room, then that old successor room is removed.|Watch the animation each time. A wrong case costs alarm. Three rounds.",
+  "hint": "Count the children. Two children: copy the minimum of the right subtree into the room, then delete that successor.",
+  "tip": "Two-children delete: replace with the inorder successor (minimum of the right subtree) or the predecessor, then delete that node, which has at most one child."
+}

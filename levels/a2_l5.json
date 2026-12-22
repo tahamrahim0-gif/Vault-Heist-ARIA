@@ -1,0 +1,14 @@
+{
+  "act": 2,
+  "level": 5,
+  "title": "Boss: the Lazy Architect",
+  "type": "bst_boss",
+  "seed": 25,
+  "n": 12,
+  "goal": "Reach the deepest key of the degenerate vault using as few steps as possible.",
+  "brief": "BOSS FIGHT. The Lazy Architect delivered every treasure in sorted order, so the vault is one long corridor as deep as it is large. Reach the deepest key before the alarm capacity runs out. This is what a BST becomes when it is never balanced.",
+  "steps": "Look at the shape: it is a single chain, every room has only one child.|The target is the deepest key, at the very bottom of the chain.|At each room choose the only door that exists and click that child. Every room entered costs 1 alarm step.|The alarm capacity is small for this boss: clicking anything but the next room in the chain only wastes steps.|There is just one round. Stay calm and click straight down the chain.",
+  "hint": "There is only one way: follow the right doors all the way down. Be quick.",
+  "tip": "Sorted insertions make a BST degenerate: height n, every operation O(n). That is why self-balancing trees (AVL) exist.",
+  "outro": "CUTSCENE - The Lazy Architect delivered every treasure in sorted order, so each new room hung off the previous one. A BST fed sorted input degenerates into a linked list of height n: every search costs O(n) instead of O(log n). The vault needs a self-balancing architect... Welcome to the AVL wing."
+}

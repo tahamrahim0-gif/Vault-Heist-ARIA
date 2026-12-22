@@ -1,0 +1,13 @@
+{
+  "act": 1,
+  "level": 5,
+  "title": "Mirror the vault",
+  "type": "mirror",
+  "seed": 15,
+  "n": 8,
+  "goal": "Swap the children of every room, starting at the leaves and moving up to the root.",
+  "brief": "The vault needs to be mirrored: every room must have its left and right child swapped. Order matters, because a parent can only be swapped after the rooms below it have been handled. Click rooms from the bottom up.",
+  "steps": "Only rooms that HAVE children can be swapped. Leaves are never clicked: clicking one costs +1 alarm.|Find the lowest such rooms first (their children are leaves) and click one. Its left and right children trade places.|Move upward level by level. A room may only be clicked after every room below it is done: clicking too early costs +1 alarm.|The root is swapped last. When every room is done and the tree equals the true mirror image, the level is cleared.|The Auto mirror button does it for you, but it counts as a hint and caps you at 2 stars.",
+  "hint": "Recursion: mirror(left), mirror(right), then swap. So lower rooms must be swapped before their parents.",
+  "tip": "mirror(node): mirror(left), mirror(right), then swap the two children. It is a postorder walk: children before parent. Cost O(n)."
+}

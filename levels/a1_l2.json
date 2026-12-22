@@ -1,0 +1,13 @@
+{
+  "act": 1,
+  "level": 2,
+  "title": "Decode the blueprint",
+  "type": "reconstruct",
+  "seed": 12,
+  "n": 7,
+  "goal": "Rebuild the hidden tree from two traversals by dragging number tokens into the gold slots.",
+  "brief": "A torn blueprint only shows two traversal lists of the hidden vault: one of them is inorder, the other is preorder (round 1) or postorder (round 2). Use them to rebuild the exact tree. You place number tokens into empty slots by dragging them with the mouse.",
+  "steps": "Read the two lists in the top bar. Preorder/postorder tell you the ROOT, inorder tells you what is LEFT and RIGHT of it.|Round 1: the first number of preorder is the root. Round 2: the last number of postorder is the root.|Find that root in the inorder list. Numbers to its left form the left subtree, numbers to its right form the right subtree.|Drag the correct token from the tray at the bottom onto a gold slot (root, L or R). Repeat for each subtree.|A wrong drop costs alarm. A correct drop makes new slots appear under it.",
+  "hint": "The first preorder value is the root; find it in the inorder list: everything to its left is the left subtree.",
+  "tip": "Inorder alone is ambiguous. Preorder or postorder alone is ambiguous. Together they identify the tree uniquely (when all keys are distinct)."
+}

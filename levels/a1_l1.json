@@ -1,0 +1,13 @@
+{
+  "act": 1,
+  "level": 1,
+  "title": "Guards on patrol",
+  "type": "traversal",
+  "seed": 11,
+  "n": 9,
+  "goal": "Click all rooms in the guards' visiting order, four times: preorder, inorder, postorder, level-order.",
+  "brief": "The vault guards walk a fixed patrol route through the rooms. You must predict that route by clicking the rooms in exactly the order the guards will visit them. You do this four times, once for each classic way of walking a binary tree.",
+  "steps": "Read the line at the top: it says which patrol you must predict (PREORDER, INORDER, POSTORDER or LEVEL-ORDER).|Start at the root (the top room) and think through the rule for that patrol.|Click each room in the order the rule would visit it. A correct click turns the room green.|A wrong click costs +1 alarm, so think before you click.|When the last room is clicked the next patrol starts automatically. After round 4 the level is cleared.",
+  "hint": "Preorder: node, left, right. Inorder: left, node, right. Postorder: left, right, node. Level-order: row by row.",
+  "tip": "Preorder = node, left, right.  Inorder = left, node, right (sorted order in a BST).  Postorder = left, right, node.  Level-order = row by row, using a queue."
+}

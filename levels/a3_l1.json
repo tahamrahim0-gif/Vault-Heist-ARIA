@@ -1,0 +1,13 @@
+{
+  "act": 3,
+  "level": 1,
+  "title": "Read the badges",
+  "type": "avl_badges",
+  "seed": 31,
+  "n": 12,
+  "goal": "Click every room whose balance badge is red with a ! (balance factor +2 or -2 or worse).",
+  "brief": "Welcome to the AVL wing. Every room shows a small balance badge: bf = height(left) - height(right). In a healthy AVL tree every badge is -1, 0 or +1. Find every room that is out of balance and click it.",
+  "steps": "Look at each badge under a room: bf +1 means left is taller, bf -1 means right is taller.|Green and yellow badges (0, +1, -1) are fine. Leave them alone.|Red badges with ! mean the room breaks the AVL rule (bf bigger than 1 or smaller than -1).|Click each red room once. Clicking a healthy room costs alarm.|The level ends when you have found all of them (counter in the top bar).",
+  "hint": "bf must be -1, 0 or +1. Look for badges like +2 or -2.",
+  "tip": "AVL rule: the balance factor of every node must be -1, 0 or +1. This keeps the height at about 1.44 log2(n)."
+}

@@ -1,0 +1,13 @@
+{
+  "act": 2,
+  "level": 4,
+  "title": "Range raid",
+  "type": "bst_range",
+  "seed": 24,
+  "n": 15,
+  "goal": "Visit every room whose key is inside [lo, hi], and skip every subtree that cannot contain one.",
+  "brief": "A range [lo, hi] is shown. Collect every key that lies inside it, but entering rooms is expensive. Use the BST order to skip whole subtrees: they turn grey (pruned) and must never be entered. Smart pruning earns bonus points.",
+  "steps": "Read the range [lo, hi] in the top bar.|Click the root. If its key is inside the range, it is collected.|If the key is bigger than lo, rooms in its LEFT subtree might still be in range. If it is smaller than hi, the RIGHT subtree might be.|Rooms that cannot contain in-range keys turn grey. Do not click them: that costs alarm. You can only enter a room through its parent.|Keep going until all keys in the range are collected (counter in the top bar). Fewer visits = more stars and bonus.",
+  "hint": "If a room is smaller than lo, nothing in its left subtree is in range. If larger than hi, skip its right subtree.",
+  "tip": "Range query visits O(h + k) nodes (k = answers). Skip the left subtree when key <= lo, skip the right subtree when key >= hi."
+}

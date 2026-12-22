@@ -1,0 +1,13 @@
+{
+  "act": 2,
+  "level": 1,
+  "title": "Search heist",
+  "type": "bst_search",
+  "seed": 21,
+  "n": 15,
+  "goal": "Find each target key by choosing the left or right door at every room, with the fewest steps.",
+  "brief": "This wing is a binary search tree: on every room, smaller keys hide in the left subtree and larger keys hide in the right one. A target key is shown at the top. Walk down from the root and choose a door at every room. Each room you enter costs 1 alarm step, so never take a wrong turn.",
+  "steps": "Read the target key in the top bar. You start at the root.|Compare the target with the number in the room you are standing in.|If the target is SMALLER, click the left child. If it is LARGER, click the right child.|Stop when you click the room that holds the target. Two rounds in total, each with a new key.|Every room entered costs alarm. The best possible score equals the number of rooms on the direct path.",
+  "hint": "Smaller than the room: left door. Larger: right door.",
+  "tip": "BST search is O(h): O(log n) in a balanced tree but O(n) in a degenerate one. Never search both sides: the ordering tells you which one."
+}

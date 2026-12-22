@@ -1,0 +1,13 @@
+{
+  "act": 1,
+  "level": 4,
+  "title": "Where the escape routes meet",
+  "type": "lca",
+  "seed": 14,
+  "n": 10,
+  "goal": "For each pair of gold rooms: click their lowest common ancestor, then type the path length between them.",
+  "brief": "Two gold rooms mark the hiding places of two thieves. Their escape routes meet somewhere above them: that meeting room is their lowest common ancestor. Find it three times, and each time also work out how many corridors the thieves must walk to reach each other.",
+  "steps": "Look at the two gold rooms. Trace each one up toward the root in your head.|Click the FIRST room that both routes share. That is the LCA. (A room can be its own ancestor.)|A wrong click costs +1 alarm. A correct click opens the number box.|Count the edges (corridors) on the path from one gold room, up to the LCA, and down to the other gold room.|Type that number and press Enter. Three pairs in total.",
+  "hint": "Walk up from both rooms; the first shared ancestor is the LCA. Path length = depth(a) + depth(b) - 2 x depth(lca).",
+  "tip": "path length = depth(a) + depth(b) - 2 x depth(lca).  In a BST the LCA is the first node whose key lies between the two keys."
+}

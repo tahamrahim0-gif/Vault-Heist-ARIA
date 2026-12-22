@@ -1,0 +1,13 @@
+{
+  "act": 2,
+  "level": 2,
+  "title": "Stash loot",
+  "type": "bst_insert",
+  "seed": 22,
+  "n": 9,
+  "goal": "Insert three keys by walking down the tree and clicking the correct empty leaf slot.",
+  "brief": "You must stash three new treasures into the BST. A new key always becomes a new leaf: walk down exactly as if you were searching for it, and when you fall off the tree, click the empty slot where the new room belongs. The third key is a duplicate and must be rejected.",
+  "steps": "Read the key to stash. Start at the root and click rooms down the correct path (smaller = left, larger = right).|When the next door would lead nowhere, gold rings marked L and R appear beside the current room.|Click the ring on the side where the key must go. The new room grows there with an animation.|The third key already exists in the tree: walk down to the room that holds it and the vault rejects it by itself (no new room).|Three rounds. Wrong turns and wrong slots cost alarm.",
+  "hint": "Walk as if searching; the key goes in the empty slot where the search would fall off the tree.",
+  "tip": "Insert in a BST = search for the key, then attach a new leaf where the search ended. Cost O(h). Duplicates are rejected in this game."
+}

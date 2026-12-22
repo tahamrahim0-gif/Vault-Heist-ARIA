@@ -1,0 +1,13 @@
+/assets/
+/shots_sfml/
+/vaultheist
+/tests
+/bench
+*.exe
+*.dll
+*.o
+/save.txt
+/leaderboard.txt
+/sandbox_save.txt
+/SFML*/
+/vault-assets.tar.gz

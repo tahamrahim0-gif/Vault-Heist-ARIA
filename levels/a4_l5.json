@@ -1,0 +1,14 @@
+{
+  "act": 4,
+  "level": 5,
+  "title": "Final vault boss",
+  "type": "heap_final",
+  "seed": 45,
+  "n": 10,
+  "goal": "Sort a fresh array on your own: build the Max Heap, then extract and repair until it is sorted.",
+  "brief": "FINAL BOSS. A fresh unsorted array, no help. First build the Max Heap, then extract and repair over and over until the whole array is sorted in ascending order. The final vault door only opens when the array is completely sorted.",
+  "steps": "Phase 1, build: starting at index n/2 - 1 and going down to 0, sift each room down by swapping it with its larger child when needed.|When no red ! is left the heap is ready. Phase 2 begins.|Press Extract Max. The largest value goes to the sorted region at the end.|Sift the new root down until the heap is valid again.|Repeat until the heap size is 0 and the array reads smallest to largest.",
+  "hint": "Phase 1: bottom-up build. Phase 2: swap root with the last active element, shrink the heap, sift down; repeat.",
+  "tip": "Why build bottom-up? Most nodes are near the leaves and move very little. That is why build-heap costs O(n).",
+  "outro": "FINAL VAULT UNLOCKED - Heap Sort is O(n log n) in the best, average and worst case, and sorts in place with O(1) extra space."
+}

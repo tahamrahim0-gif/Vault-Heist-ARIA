@@ -1,0 +1,69 @@
+=== 1. Height comparison (final height, nodes counted) ===
+n        input                 BST      AVL
+100      random                 13        8
+100      sorted                100        7
+1000     random                 23       12
+1000     sorted               1000       10
+10000    random                 30       16
+10000    sorted              10000       14
+
+=== 2. Search cost (10,000 random searches, same keys) ===
+n        input            tree        avg cmp      time ms
+100      random           BST            7.03        0.603
+100      random           AVL            5.91        0.628
+100      sorted           BST           50.55        1.367
+100      sorted           AVL            5.80        0.443
+1000     random           BST           11.89        0.743
+1000     random           AVL            9.16        0.817
+1000     sorted           BST          500.51       15.005
+1000     sorted           AVL            8.99        0.828
+10000    random           BST           16.70        1.524
+10000    random           AVL           12.56        1.441
+
+=== 3. AVL rotation count (insert then delete all) ===
+n        input          rot/insert     rot/delete max rot/delete
+100      random              0.750          0.370              4
+100      sorted              0.930          0.260              4
+1000     random              0.708          0.353              4
+1000     sorted              0.990          0.287              4
+10000    random              0.694          0.384              6
+10000    sorted              0.999          0.269              6
+
+=== 4. Order statistics: 1,000 kth queries, AVL kth() vs BST inorder scan ===
+n                AVL ms         BST ms
+100               0.041          0.182
+1000              0.067          1.373
+
+=== 5. Heap construction (bottom-up) ===
+n        input                 swaps  comparisons      swaps/n    time ms
+100      random                   64          177        0.640      0.003
+100      sorted                   96          190        0.960      0.001
+100      reverse-sorted            0           99        0.000      0.001
+1000     random                  733         1860        0.733      0.014
+1000     sorted                  992         1982        0.992      0.007
+1000     reverse-sorted            0          999        0.000      0.004
+10000    random                 7400        18781        0.740      0.134
+10000    sorted                 9992        19982        0.999      0.077
+10000    reverse-sorted            0         9999        0.000      0.040
+
+=== 6. Heap Sort (n log n) ===
+n        input             comparisons        swaps cmp/(n lg n)    time ms
+100      random                   1028          577        1.713      0.006
+100      sorted                   1081          640        1.802      0.006
+100      reverse-sorted            944          516        1.573      0.005
+100      duplicate-heavy          1003          546        1.672      0.005
+1000     random                  16874         9089        1.875      0.081
+1000     sorted                  17583         9708        1.954      0.063
+1000     reverse-sorted          15965         8316        1.774      0.062
+1000     duplicate-heavy         15662         8219        1.740      0.069
+10000    random                 235322       124131        1.810      1.183
+10000    sorted                 244460       131956        1.880      0.695
+10000    reverse-sorted         226682       116696        1.744      0.714
+10000    duplicate-heavy        217357       112340        1.672      0.734
+
+=== 7. Sorting comparison (n = 10,000, random input; aux = extra memory) ===
+algorithm         time ms  comparisons  swaps/moves aux space     
+insertion          18.302     25259250     25249268 O(1)          
+merge               0.882       120457       133616 O(n)          
+quick               0.891       171220        33807 O(log n) stack
+heap                1.136       235317       124234 O(1)          

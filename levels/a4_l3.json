@@ -1,0 +1,13 @@
+{
+  "act": 4,
+  "level": 3,
+  "title": "Extract the greatest treasure",
+  "type": "heap_extract",
+  "seed": 43,
+  "n": 9,
+  "goal": "Extract the max five times, repairing the heap after each extraction.",
+  "brief": "Extract the greatest treasure five times. Extracting means the biggest value (the root) leaves the heap: it is swapped with the last active element, the heap shrinks by one, and the new root is probably wrong. You must repair the heap before taking the next maximum.",
+  "steps": "Press Extract Max. The root swaps with the last active element and moves into the sorted region (green).|The heap is now one smaller and the new root is out of place (red !).|Sift that root down: click it and its LARGER child to swap, repeat until no ! remains.|Press Extract Max again. Do this five times in total (counter in the top bar).|Repairing without extra swaps keeps you at 3 stars.",
+  "hint": "Extract Max, then sift the new root down. The extracted value lands in the sorted region.",
+  "tip": "extractMax = O(log n): swap root with the last element, shrink the heap, sift down. Repeating it n times is heap sort."
+}

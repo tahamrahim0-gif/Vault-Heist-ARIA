@@ -1,0 +1,13 @@
+{
+  "act": 4,
+  "level": 2,
+  "title": "Repair the security locks",
+  "type": "heap_repair",
+  "seed": 42,
+  "n": 11,
+  "goal": "Restore the Max Heap in three rounds by sifting the disturbed value up or down.",
+  "brief": "A single value of a valid heap was disturbed, and the security locks are broken. Find the violation and repair it with the fewest swaps: sift the value DOWN if it is too small for its place, or UP if it is too large.",
+  "steps": "Look for the red ! mark: it shows a child that is larger than its parent.|If a small value sits too high, it must sink: swap it with its LARGER child, again and again until it fits.|If a large value sits too low, it must rise: swap it with its parent while it is bigger.|Click the two cells to swap (array view or tree view, both work).|Fewer swaps = more stars. Three rounds.",
+  "hint": "Sift-down: swap with the larger child until the value fits. Sift-up: swap with the parent while the value is bigger.",
+  "tip": "Sift-down (heapify) and sift-up both take O(log n). Which one you need depends on whether the changed value became smaller or larger."
+}
